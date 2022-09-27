@@ -6,7 +6,7 @@
 Concept ของเกม Student Nvaders คือเราได้รับแรงบรรดาลใจมาจากเกม Chicken invaders และ Space invaders
 
 ![lot-cute-space-invaders-pixel-art-style-deep-space-background-vintage-gamescreen_88653-1367](https://user-images.githubusercontent.com/110969050/192542216-9e1061ee-f65e-4fe7-acea-e2eb0b3878f4.jpg)
-![643x0w](https://user-images.githubusercontent.com/110969050/192542726-dd1873a5-7f52-4469-a6ba-53f3a8f5ecb5.jpg
+![643x0w](https://user-images.githubusercontent.com/110969050/192550442-fec389bf-9035-4b2f-934f-5a3e74e68083.jpg)
 
 # HOW TO PLAY
 ## เลือกด่านที่เราต้องการเล่น มีทั้งหมด 6 ด่าน (stage 1.1, stage 1.2, mid-term, stage 2.1, stage 2.2, final)
